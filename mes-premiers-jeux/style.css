@@ -1,0 +1,7 @@
+:root{--bg:#FBF1E1;--ink:#3A2A22;--sun:#A8D3EF;--tomate:#D9483B;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#2A1F19;--ink:#FFF3DC;--card:#3A2A22}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--sun);padding:32px 16px;text-align:center;color:#3A2A22}header img{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 14px rgba(58,42,34,.25)}
+h1{margin:12px 0 0;font-size:28px;line-height:1.2}main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+section{background:var(--card);border-radius:20px;padding:20px 22px;margin:18px 0;box-shadow:0 3px 10px rgba(58,42,34,.08)}
+h2{margin:0 0 8px;font-size:21px}a{color:var(--tomate)}nav{text-align:center;margin-top:8px}nav a{margin:0 8px}
